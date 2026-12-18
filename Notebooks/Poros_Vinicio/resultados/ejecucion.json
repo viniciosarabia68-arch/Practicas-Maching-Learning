@@ -1,0 +1,25 @@
+{
+  "metodo": "Adaptativo",
+  "origen": "Trazado manual de Vinicio Sarabia",
+  "poros_ref": 12,
+  "positivos_ref": 21675,
+  "referencia_sha256": "fa7ca1a4159483be7c6ad8e202a51c92ed30b2af339138a067f02416b9cbefb9",
+  "diferencia_iou": 0.004871022525590685,
+  "polvo": [
+    957,
+    134,
+    60,
+    41
+  ],
+  "id_sensible": 6,
+  "razones": [
+    1.827377283192112,
+    1.822115159921987,
+    1.8199592111013552
+  ],
+  "python": "3.14.6",
+  "opencv": "5.1.0",
+  "numpy": "2.4.6",
+  "pandas": "3.0.3",
+  "matplotlib": "3.11.0"
+}

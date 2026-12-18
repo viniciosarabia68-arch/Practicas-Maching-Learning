@@ -1,0 +1,5 @@
+﻿muestra,metodo,inicial,apertura,cierre,baja_borde,sin_borde,baja_area,validos
+A,Otsu,125,122,121,6,115,67,48
+A,Adaptativo,121,119,118,6,112,64,48
+B,Otsu,177,148,147,14,133,85,48
+B,Adaptativo,121,119,119,6,113,65,48

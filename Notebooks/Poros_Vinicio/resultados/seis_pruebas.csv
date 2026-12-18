@@ -1,0 +1,7 @@
+﻿muestra,factor,metodo,validos,pixeles,cobertura_pct,alargados,alargados_pct,revisar
+A,0.8,Adaptativo,48,75542,9.44275,9,18.75,No
+A,1.0,Adaptativo,48,75528,9.441,9,18.75,No
+A,1.2,Adaptativo,48,75527,9.440875,9,18.75,No
+B,0.8,Adaptativo,48,69958,8.74475,38,79.16666666666667,Sí
+B,1.0,Adaptativo,48,69923,8.740375,38,79.16666666666667,Sí
+B,1.2,Adaptativo,48,69934,8.74175,38,79.16666666666667,Sí

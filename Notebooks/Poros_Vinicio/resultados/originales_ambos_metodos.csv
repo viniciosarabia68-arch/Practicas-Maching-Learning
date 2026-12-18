@@ -1,0 +1,5 @@
+﻿muestra,factor,metodo,validos,pixeles,cobertura_pct,alargados,alargados_pct,revisar
+A,1.0,Otsu,48,75112,9.389,9,18.75,No
+A,1.0,Adaptativo,48,75528,9.441,9,18.75,No
+B,1.0,Otsu,48,70859,8.857375,38,79.16666666666667,Sí
+B,1.0,Adaptativo,48,69923,8.740375,38,79.16666666666667,Sí

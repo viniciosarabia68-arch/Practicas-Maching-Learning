@@ -1,0 +1,7 @@
+﻿,Resultado
+Accuracy,0.609733909483739
+Precision_inasistencia,0.2892917211736124
+Recall_inasistencia,0.7606879606879607
+F1_inasistencia,0.4191714053614947
+ROC_AUC,0.7233489704659115
+Average_Precision,0.3262595736373999
